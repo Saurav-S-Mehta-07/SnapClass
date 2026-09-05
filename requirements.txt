@@ -1,0 +1,24 @@
+#  utilities
+numpy
+pandas
+
+# face recognition
+scikit-learn
+# face 
+dlib-bin
+
+git+https://github.com/ageitgey/face_recognition_models
+setuptools<70.0.0
+
+# for database
+supabase
+bcrypt
+
+# for QR
+segno
+
+# deal with images
+pillow
+
+# for design
+streamlit
