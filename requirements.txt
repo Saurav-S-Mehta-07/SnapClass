@@ -23,6 +23,9 @@ pillow
 # for design
 streamlit
 
+torch
+
 # for voice 
 librosa
 resemblyzer
+webrtcvad-wheels
