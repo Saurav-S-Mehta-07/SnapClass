@@ -15,7 +15,7 @@ def get_voice_embedding(audio_bytes):
         audio, sr = librosa.load(io.BytesIO(audio_bytes), sr=16000)
         wav = preprocess_wav(audio)
         embedding = encoder.embed_utterance(wav)
-        return embedding.toList() # 256 D 
+        return embedding.tolist() # 256 D 
     
     except Exception as e:
         st.error("voice recog error")
@@ -29,7 +29,7 @@ def identify_speaker(new_embedding, candidates_dict, threshold=0.65):
     best_sid = None
     best_score = -1.0
 
-    for sid, stored_embedding in candidates_dict.item():
+    for sid, stored_embedding in candidates_dict.items():
         if stored_embedding:
             similarity = np.dot(new_embedding, stored_embedding)
             if similarity > best_score:
@@ -47,7 +47,7 @@ def process_bulk_audio(audio_bytes, candidates_dict, threshold=0.65):
     try : 
         encoder = load_voice_encoder()
 
-        audio, sr = librosa.load(io.ByteIO(audio_bytes), sr=16000)
+        audio, sr = librosa.load(io.BytesIO(audio_bytes), sr=16000)
         segments = librosa.effects.split(audio, top_db=30)
 
         identified_results = {}
