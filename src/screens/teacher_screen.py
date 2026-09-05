@@ -9,11 +9,34 @@ def teacher_screen():
     style_background_dashboard()
     style_base_layout()
 
-    if 'teacher_login_type' not in st.session_state or st.session_state.teacher_login_type=="login":
+    if "teacher_data" in st.session_state:
+       teacher_dashboard()
+    elif 'teacher_login_type' not in st.session_state or st.session_state.teacher_login_type=="login":
         teacher_screen_login()
     elif st.session_state.teacher_login_type == "register":
         teacher_screen_register()
 
+
+
+def teacher_dashboard():
+   teacher_data = st.session_state.teacher_data
+
+   st.header(f"""welcome {teacher_data["name"]}!""")
+
+
+def login_teacher(teacher_username, teacher_pass):
+   if not teacher_username or not teacher_pass:
+      return False
+
+   teacher = teacher_login(teacher_username, teacher_pass)
+
+   if teacher :
+      st.session_state.user_role = 'teacher'
+      st.session_state.teacher_data = teacher
+      st.session_state.is_logged_in = True
+      return True
+
+   return False
 
 def teacher_screen_login():
    col1, col2 = st.columns(2)
@@ -36,7 +59,7 @@ def teacher_screen_login():
    btcol1, btcol2 = st.columns(2)
    with btcol1:
       if st.button("Login", icon=":material/passkey:", shortcut="control+enter", width="stretch", key="teacherlogin"):
-         if teacher_login(teacher_username, teacher_pass):
+         if login_teacher(teacher_username, teacher_pass):
             st.toast("welcome back!", icon="👋")
             import time
             time.sleep(2)
