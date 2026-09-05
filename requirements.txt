@@ -22,3 +22,7 @@ pillow
 
 # for design
 streamlit
+
+# for voice 
+librosa
+resemblyzer
