@@ -1,5 +1,4 @@
 from src.database.config import supabase
-
 import bcrypt
 
 def hash_pass(password):
