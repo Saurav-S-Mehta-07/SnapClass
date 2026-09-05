@@ -59,9 +59,9 @@ def student_screen():
 
                if student :
                   st.session_state.is_logged_in =  True
-                  st.seesion_state.user_role = 'student'
+                  st.session_state.user_role = 'student'
                   st.session_state.student_data = student
-                  st.toast(f"welcome back {student["name"]}")
+                  st.toast(f'welcome back {student["name"]}')
                   time.sleep(2)
                   st.rerun()
             else :
@@ -102,7 +102,7 @@ def student_screen():
                      if response_data:
                         train_classifier()
                         st.session_state.is_logged_in =  True
-                        st.seesion_state.user_role = 'student'
+                        st.session_state.user_role = 'student'
                         st.session_state.student_data = response_data[0]
                         st.toast(f"Profile Created! Hi {new_name}")
                         time.sleep(2)
