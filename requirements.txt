@@ -1,3 +1,6 @@
+# for design
+streamlit
+
 #  utilities
 numpy
 pandas
@@ -19,9 +22,6 @@ segno
 
 # deal with images
 pillow
-
-# for design
-streamlit
 
 torch
 
