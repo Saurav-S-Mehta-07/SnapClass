@@ -45,6 +45,7 @@ The `Images/` directory contains real captures of the running Streamlit applicat
 
 <div align="center">
   <img src="Images/snap-student-flow-2-enroll.png" alt="Student quick enrollment dialog" width="31%">
+  <img src="Images/my.png" alt="Student quick enrollment dialog" width="31%">
   <img src="Images/snap-student-flow-3-dashboard.png" alt="Student enrolled subjects dashboard" width="31%">
 </div>
 
