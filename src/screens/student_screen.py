@@ -77,7 +77,7 @@ def student_dashboard():
       stats = stats_map.get(sid, {"total":0, "attended":0})
 
       def unenroll_btn():
-         if st.button("Unenroll from this course",icon=":material/delete_forever:", type="tertiary", width="stretch"):
+         if st.button("Unenroll from this course",icon=":material/delete_forever:", type="tertiary", width="stretch",key=f"{student_id}_{sid}"):
             unenroll_student_from_subject(student_id, sid)
             st.toast(f"Unenrolled from {sub['name']} successfully")
             st.rerun()
