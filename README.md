@@ -23,30 +23,30 @@ The `Images/` directory contains real captures of the running Streamlit applicat
 ### Landing and portals
 
 <div align="center">
-  <img src="Images/snap-landing.png" alt="SnapClass landing page with student and teacher portals" width="31%">
-  <img src="Images/snap-teacher-flow-1-login.png" alt="Teacher login screen" width="31%">
-  <img src="Images/snap-teacher-flow-2-dashboard.png" alt="Teacher attendance dashboard" width="31%">
+  <img src="Images/home_screen.png" alt="SnapClass landing page with student and teacher portals" width="31%">
+  <img src="Images/teacher_login.png" alt="Teacher login screen" width="31%">
+  <img src="Images/teacher_dashboard.png" alt="Teacher attendance dashboard" width="31%">
 </div>
 
 ### Teacher workflow
 
 <div align="center">
-  <img src="Images/snap-teacher-flow-3-create-course.png" alt="Create subject dialog" width="31%">
-  <img src="Images/snap-teacher-flow-4-share-qr-or-link.png" alt="Share subject QR code and join link" width="31%">
-  <img src="Images/snap-teacher-flow-5.2-photo-attendance.png" alt="Face attendance results review" width="31%">
+  <img src="Images/create_new_subject.png" alt="Create subject dialog" width="31%">
+  <img src="Images/qr.png" alt="Share subject QR code and join link" width="31%">
+  <img src="Images/voice_attendence.png" alt="Face attendance results review" width="31%">
 </div>
 
 <div align="center">
-  <img src="Images/snap-teacher-flow-5.1-voice-attendance.png" alt="Voice attendance results review" width="31%">
-  <img src="Images/snap-teacher-flow-5-see-stored-records.png" alt="Stored attendance records" width="31%">
+  <img src="Images/student_enroll.png" alt="Voice attendance results review" width="31%">
+  <img src="Images/student_dashboard.png" alt="Stored attendance records" width="31%">
 </div>
 
 ### Student workflow
 
 <div align="center">
-  <img src="Images/snap-student-flow-2-enroll.png" alt="Student quick enrollment dialog" width="31%">
-  <img src="Images/my.png" alt="Student quick enrollment dialog" width="31%">
-  <img src="Images/snap-student-flow-3-dashboard.png" alt="Student enrolled subjects dashboard" width="31%">
+  <img src="Images/student_dashboard.png" alt="Student quick enrollment dialog" width="31%">
+  <img src="Images/student_login.png" alt="Student quick enrollment dialog" width="31%">
+  <img src="Images/student_enroll.png" alt="Student enrolled subjects dashboard" width="31%">
 </div>
 
 ## Features
