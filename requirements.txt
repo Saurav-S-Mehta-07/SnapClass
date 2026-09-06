@@ -17,6 +17,10 @@ setuptools<70.0.0
 supabase
 bcrypt
 
+postgrest
+httpx
+httpcore
+
 # for QR
 segno
 
