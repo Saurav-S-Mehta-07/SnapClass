@@ -28,7 +28,7 @@ def auto_enroll_dialog(subject_code):
 
     if check.data:
         st.info("You're already enrolled")
-        if st.button("Close"):
+        if st.button("Got it!"):
                     st.query_params.clear()
                     st.rerun()
         return
